@@ -1,4 +1,4 @@
-# 🧠 Sistema de Gerenciamento
+# 🧠 Sistema de Gerenciamento Desktop
 
 👋 Olá! Seja bem-vindo ao meu projeto.
 
